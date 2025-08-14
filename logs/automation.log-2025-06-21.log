@@ -1,0 +1,61 @@
+13:16:44.503 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on my account link
+13:16:51.531 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on register link
+13:16:51.534 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:16:51.783 [main] INFO  testCases.TC001_AccountRegistrationTest - continue confirmation 
+13:16:53.877 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+13:18:46.544 [main] INFO  testCases.TC002_LoginTest - Starting TO002_LoginTest
+13:18:47.141 [main] INFO  testCases.TC002_LoginTest - on login page
+13:18:47.358 [main] INFO  testCases.TC002_LoginTest - Successfully logged in
+13:18:50.218 [main] INFO  testCases.TC002_LoginTest -  TO002_LoginTest Finished
+13:19:37.180 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/vipulpatil/eclipse-workspace/Day1/OpenCartV1/src/test/java/testCases/Grouping.xml
+
+13:19:39.861 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+13:20:17.643 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on my account link
+13:20:21.262 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on register link
+13:20:21.266 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:20:21.475 [main] INFO  testCases.TC001_AccountRegistrationTest - continue confirmation 
+13:20:25.338 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+13:20:25.358 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+13:20:28.706 [main] INFO  testCases.TC002_LoginTest - Starting TO002_LoginTest
+13:21:50.235 [main] INFO  testCases.TC002_LoginTest - on login page
+13:21:50.393 [main] INFO  testCases.TC002_LoginTest - Successfully logged in
+13:21:52.300 [main] INFO  testCases.TC002_LoginTest -  TO002_LoginTest Finished
+13:22:12.963 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/vipulpatil/eclipse-workspace/Day1/OpenCartV1/src/test/java/testCases/Grouping.xml
+
+13:23:05.194 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+13:23:05.278 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on my account link
+13:26:05.310 [main] ERROR testCases.TC001_AccountRegistrationTest - Test fail
+13:28:53.932 [main] INFO  testCases.TC002_LoginTest - Starting TO002_LoginTest
+13:28:59.220 [main] INFO  testCases.TC002_LoginTest - on login page
+13:28:59.463 [main] INFO  testCases.TC002_LoginTest - Successfully logged in
+13:29:01.710 [main] INFO  testCases.TC002_LoginTest -  TO002_LoginTest Finished
+13:31:19.273 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/vipulpatil/eclipse-workspace/Day1/OpenCartV1/src/test/java/testCases/Grouping.xml
+
+13:31:58.476 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+13:31:58.560 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on my account link
+13:32:07.278 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on register link
+13:32:07.283 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:32:07.609 [main] INFO  testCases.TC001_AccountRegistrationTest - continue confirmation 
+13:32:12.716 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+13:32:12.748 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+13:32:50.120 [main] INFO  testCases.TC002_LoginTest - Starting TO002_LoginTest
+13:32:50.702 [main] INFO  testCases.TC002_LoginTest - on login page
+13:32:50.867 [main] INFO  testCases.TC002_LoginTest - Successfully logged in
+13:32:52.344 [main] INFO  testCases.TC002_LoginTest -  TO002_LoginTest Finished
+13:33:54.819 [main] INFO  testCases.TC003_LoginTestDDT - Starting TC003_LoginTest
+13:33:58.742 [main] INFO  testCases.TC003_LoginTestDDT -  TC003_LoginTest Finished
+13:33:58.747 [main] INFO  testCases.TC003_LoginTestDDT - Starting TC003_LoginTest
+13:34:06.595 [main] INFO  testCases.TC003_LoginTestDDT - Starting TC003_LoginTest
+13:34:11.637 [main] INFO  testCases.TC003_LoginTestDDT - Starting TC003_LoginTest
+13:34:24.024 [main] INFO  testCases.TC003_LoginTestDDT -  TC003_LoginTest Finished
+13:34:24.030 [main] INFO  testCases.TC003_LoginTestDDT - Starting TC003_LoginTest
+13:34:27.092 [main] INFO  testCases.TC003_LoginTestDDT -  TC003_LoginTest Finished
+13:44:10.674 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/vipulpatil/eclipse-workspace/Day1/OpenCartV1/src/test/java/testCases/Grouping.xml
+
+13:44:58.696 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+13:44:58.784 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on my account link
+13:45:09.446 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on register link
